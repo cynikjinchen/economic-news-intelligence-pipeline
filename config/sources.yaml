@@ -1,0 +1,1251 @@
+sources:
+- name: 中国新闻网即时新闻
+  method: rss
+  category: domestic
+  url: https://www.chinanews.com.cn/rss/scroll-news.xml
+  source_weight: 7
+  source_group: chinanews
+  source_type: core
+  tags:
+  - 综合
+  - 即时
+  - 国内
+  - 主头条
+- name: 中国新闻网要闻导读
+  method: rss
+  category: domestic
+  url: https://www.chinanews.com.cn/rss/importnews.xml
+  source_weight: 7
+  source_group: chinanews
+  source_type: core
+  tags:
+  - 综合
+  - 要闻
+  - 主头条
+- name: 中国新闻网时政新闻
+  method: rss
+  category: domestic
+  url: https://www.chinanews.com.cn/rss/china.xml
+  source_weight: 6
+  source_group: chinanews
+  source_type: core
+  tags:
+  - 时政
+  - 国内
+  - 政策
+- name: 中国新闻网社会新闻
+  method: rss
+  category: domestic
+  url: https://www.chinanews.com.cn/rss/society.xml
+  source_weight: 5
+  source_group: chinanews
+  source_type: core
+  tags:
+  - 社会
+  - 国内
+- name: 中国新闻网财经新闻
+  method: rss
+  category: domestic
+  url: https://www.chinanews.com.cn/rss/finance.xml
+  source_weight: 8
+  source_group: chinanews
+  source_type: core
+  tags:
+  - 财经
+  - 宏观
+  - 市场
+  - 贸易
+- name: 人民网 RSS OPML 自动发现
+  method: opml_discovery
+  category: domestic
+  url: https://www.people.com.cn/rss/opml.xml
+  enabled: false
+  source_weight: 7
+  source_group: people
+  source_type: core
+  tags:
+  - 人民网
+  - 综合
+  - 财经
+  - 时政
+  rss_keywords:
+  - finance
+  - politics
+  - economy
+  - society
+  - world
+  - 财经
+  - 经济
+  - 时政
+  - 社会
+  - 国际
+  max_feeds: 8
+  stale_days: 2
+  notes: disabled_2026-08-12_probe_stale_across_recent_dates
+- name: 新华网 RSS 自动发现
+  method: rss_list
+  category: domestic
+  url: https://www.news.cn/linktous.htm
+  enabled: false
+  source_weight: 6
+  source_group: xinhua
+  source_type: optional
+  tags:
+  - 新华网
+  - 财经
+  - 金融
+  - 科技
+  feed_urls:
+  - http://www.xinhuanet.com/finance/news_finance.xml
+  - http://www.xinhuanet.com/fortune/news_fortune.xml
+  - http://www.xinhuanet.com/tech/news_tech.xml
+  - http://www.xinhuanet.com/politics/news_politics.xml
+  stale_days: 2
+  notes: disabled_2026-08-12_probe_stale_across_recent_dates
+- name: 人民网时政新闻
+  method: rss
+  category: domestic
+  url: http://www.people.com.cn/rss/politics.xml
+  enabled: false
+  source_weight: 9
+  source_group: people
+  source_type: core
+  tags:
+  - 时政
+  - 国内
+  - 政策
+  - 主头条
+  notes: disabled_2026-06-15_check_sources_stale_latest_2025-06-05
+- name: 人民网社会新闻
+  method: rss
+  category: domestic
+  url: http://www.people.com.cn/rss/society.xml
+  enabled: false
+  source_weight: 7
+  source_group: people
+  source_type: core
+  tags:
+  - 社会
+  - 国内
+  notes: disabled_2026-06-15_check_sources_stale_latest_2025-06-05
+- name: 人民网法治新闻
+  method: rss
+  category: domestic
+  url: http://www.people.com.cn/rss/legal.xml
+  enabled: false
+  source_weight: 7
+  source_group: people
+  source_type: optional
+  tags:
+  - 法治
+  - 监管
+  - 社会
+  notes: disabled_2026-06-15_check_sources_stale_latest_2025-06-05
+- name: 人民网国际新闻
+  method: rss
+  category: domestic
+  url: http://www.people.com.cn/rss/world.xml
+  enabled: false
+  source_weight: 6
+  source_group: people
+  source_type: optional
+  tags:
+  - 国际
+  - 外交
+  - 中国关联
+  notes: disabled_2026-06-15_check_sources_stale_latest_2025-06-05
+- name: 新浪财经要闻
+  method: rss_index
+  category: domestic
+  url: https://rss.sina.com.cn/finance/
+  source_weight: 8
+  source_group: sina_finance
+  source_type: core
+  tags:
+  - 财经
+  - 市场
+  - 期货
+  - 外汇
+  rss_keywords:
+  - 财经要闻
+  - 焦点新闻
+  - 股票要闻
+  - 期货
+  - 外汇
+  - 美股
+  - 港股
+- name: 国家统计局 RSS / 数据发布
+  method: rss_index_or_rss
+  category: domestic
+  url: https://www.stats.gov.cn/wzgl/rss/
+  source_weight: 9
+  source_group: stats
+  source_type: core
+  tags:
+  - 国家统计局
+  - GDP
+  - CPI
+  - PPI
+  - 工业增加值
+  - 宏观数据
+  rss_keywords:
+  - 数据
+  - 统计
+  - CPI
+  - PPI
+  - GDP
+  - 工业增加值
+  fallback_urls:
+  - https://www.stats.gov.cn/sj/zxfb/
+- name: 国内宏观金融 Topic
+  method: google_news_rss
+  category: domestic
+  query: (央行 OR 人民银行 OR 社融 OR 金融统计 OR 人民币 OR 外汇 OR 银行 OR 信贷 OR 利率 OR 降息 OR 加息)
+  source_weight: 8
+  source_group: google_topic
+  topic_group: topic_macro_finance
+  source_type: core
+  tags:
+  - 宏观
+  - 金融
+  - 央行
+  - 银行
+  - 外汇
+  max_items: 20
+- name: 国内贸易进出口 Topic
+  method: google_news_rss
+  category: domestic
+  query: (商务部 OR 海关总署 OR 海关 OR 进出口 OR 关税 OR 外资 OR 出口管制 OR 供应链 OR 贸易)
+  source_weight: 8
+  source_group: google_topic
+  topic_group: topic_trade_customs
+  source_type: core
+  tags:
+  - 贸易
+  - 进出口
+  - 海关
+  - 关税
+  max_items: 20
+- name: 国内商品期货 Topic
+  method: google_news_rss
+  category: domestic
+  query: (期货 OR 大宗商品 OR 商品市场 OR 铜 OR 铝 OR 锌 OR 镍 OR 铁矿石 OR 钢铁 OR 原油 OR 天然气 OR 煤炭 OR
+    航运)
+  source_weight: 8
+  source_group: google_topic
+  topic_group: topic_commodities
+  source_type: core
+  tags:
+  - 期货
+  - 商品
+  - 金属
+  - 能源
+  - 航运
+  max_items: 20
+- name: 国内农产品 Topic
+  method: google_news_rss
+  category: domestic
+  query: (农产品 OR 粮食 OR 玉米 OR 大豆 OR 豆粕 OR 棕榈油 OR 白糖 OR 棉花 OR 生猪 OR 菜粕)
+  source_weight: 8
+  source_group: google_topic
+  topic_group: topic_agriculture
+  source_type: core
+  tags:
+  - 农产品
+  - 粮食
+  - 大豆
+  - 棉花
+  - 糖
+  max_items: 20
+- name: 国内宏观数据 Topic
+  method: google_news_rss
+  category: domestic
+  query: (国家统计局 OR CPI OR PPI OR GDP OR 工业增加值 OR 社会消费品零售 OR 固定资产投资 OR PMI)
+  source_weight: 8
+  source_group: google_topic
+  topic_group: topic_macro_data
+  source_type: core
+  tags:
+  - 宏观数据
+  - CPI
+  - PPI
+  - GDP
+  - PMI
+  max_items: 20
+- name: 国内财政债券 Topic
+  method: google_news_rss
+  category: domestic
+  query: (财政部 OR 国债 OR 地方债 OR 特别国债 OR 财政政策 OR 税收 OR 预算)
+  source_weight: 8
+  source_group: google_topic
+  topic_group: topic_fiscal_bond
+  source_type: core
+  tags:
+  - 财政
+  - 国债
+  - 地方债
+  - 税收
+  max_items: 20
+- name: 国内产业科技金融 Topic
+  method: google_news_rss
+  category: domestic
+  query: (AI OR 人工智能 OR 芯片 OR 半导体 OR 新能源 OR 算力 OR 数据中心 OR 机器人 OR 智能汽车 OR 低空经济)
+  source_weight: 7
+  source_group: google_topic
+  topic_group: topic_industry_tech
+  source_type: core
+  tags:
+  - AI
+  - 芯片
+  - 半导体
+  - 新能源
+  - 产业
+  max_items: 20
+- name: 国内公司资本市场 Topic
+  method: google_news_rss
+  category: domestic
+  query: (A股 OR 港股 OR 中国IPO OR A股上市 OR 港股上市 OR 资本市场 OR 证监会 OR 证券 OR 股市 OR 债券)
+  source_weight: 8
+  source_group: google_topic
+  topic_group: topic_capital_market
+  source_type: core
+  tags:
+  - A股
+  - 港股
+  - IPO
+  - 资本市场
+  - 债券
+  max_items: 20
+- name: Bing 国内宏观金融 Topic
+  method: bing_news_rss
+  category: domestic
+  query: (央行 OR 人民银行 OR 社融 OR 金融统计 OR 人民币 OR 外汇 OR 银行 OR 信贷 OR 利率 OR 降息 OR 加息)
+  source_weight: 7
+  source_group: bing_topic
+  topic_group: topic_macro_finance
+  source_type: bing_fallback
+  tags:
+  - 宏观
+  - 金融
+  - 央行
+  - 银行
+  - 外汇
+  max_items: 10
+- name: Bing 国内贸易进出口 Topic
+  method: bing_news_rss
+  category: domestic
+  query: (商务部 OR 海关总署 OR 海关 OR 进出口 OR 关税 OR 外资 OR 出口管制 OR 供应链 OR 贸易)
+  source_weight: 7
+  source_group: bing_topic
+  topic_group: topic_trade_customs
+  source_type: bing_fallback
+  tags:
+  - 贸易
+  - 进出口
+  - 海关
+  - 关税
+  max_items: 10
+- name: Bing 国内商品期货 Topic
+  method: bing_news_rss
+  category: domestic
+  query: (期货 OR 大宗商品 OR 商品市场 OR 铜 OR 铝 OR 锌 OR 镍 OR 铁矿石 OR 钢铁 OR 原油 OR 天然气 OR 煤炭 OR
+    航运)
+  source_weight: 7
+  source_group: bing_topic
+  topic_group: topic_commodities
+  source_type: bing_fallback
+  tags:
+  - 期货
+  - 商品
+  - 金属
+  - 能源
+  - 航运
+  max_items: 10
+- name: Bing 国内农产品 Topic
+  method: bing_news_rss
+  category: domestic
+  query: (农产品 OR 粮食 OR 玉米 OR 大豆 OR 豆粕 OR 棕榈油 OR 白糖 OR 棉花 OR 生猪 OR 菜粕)
+  source_weight: 7
+  source_group: bing_topic
+  topic_group: topic_agriculture
+  source_type: bing_fallback
+  tags:
+  - 农产品
+  - 粮食
+  - 大豆
+  - 棉花
+  - 糖
+  max_items: 10
+- name: Bing 国内宏观数据 Topic
+  method: bing_news_rss
+  category: domestic
+  query: (国家统计局 OR CPI OR PPI OR GDP OR 工业增加值 OR 社会消费品零售 OR 固定资产投资 OR PMI)
+  source_weight: 7
+  source_group: bing_topic
+  topic_group: topic_macro_data
+  source_type: bing_fallback
+  tags:
+  - 宏观数据
+  - CPI
+  - PPI
+  - GDP
+  - PMI
+  max_items: 10
+- name: Bing 国内财政债券 Topic
+  method: bing_news_rss
+  category: domestic
+  query: (财政部 OR 国债 OR 地方债 OR 特别国债 OR 财政政策 OR 税收 OR 预算)
+  source_weight: 7
+  source_group: bing_topic
+  topic_group: topic_fiscal_bond
+  source_type: bing_fallback
+  tags:
+  - 财政
+  - 国债
+  - 地方债
+  - 税收
+  max_items: 10
+- name: Bing 国内产业科技金融 Topic
+  method: bing_news_rss
+  category: domestic
+  query: (AI OR 人工智能 OR 芯片 OR 半导体 OR 新能源 OR 算力 OR 数据中心 OR 机器人 OR 智能汽车 OR 低空经济)
+  source_weight: 6
+  source_group: bing_topic
+  topic_group: topic_industry_tech
+  source_type: bing_fallback
+  tags:
+  - AI
+  - 芯片
+  - 半导体
+  - 新能源
+  - 产业
+  max_items: 10
+- name: Bing 国内公司资本市场 Topic
+  method: bing_news_rss
+  category: domestic
+  query: (A股 OR 港股 OR 中国IPO OR A股上市 OR 港股上市 OR 资本市场 OR 证监会 OR 证券 OR 股市 OR 债券)
+  source_weight: 7
+  source_group: bing_topic
+  topic_group: topic_capital_market
+  source_type: bing_fallback
+  tags:
+  - A股
+  - 港股
+  - IPO
+  - 资本市场
+  - 债券
+  max_items: 10
+- name: 国家发展改革委新闻发布
+  method: html
+  category: domestic
+  url: https://www.ndrc.gov.cn/xwdt/xwfb/
+  source_weight: 9
+  source_group: ndrc
+  source_type: optional
+  tags:
+  - 发改委
+  - 宏观
+  - 政策
+  - 价格
+  - 产业
+- name: 商务部新闻发布
+  method: html
+  category: domestic
+  url: https://www.mofcom.gov.cn/xwfb/index.html
+  source_weight: 10
+  source_group: mofcom
+  source_type: optional
+  tags:
+  - 商务部
+  - 贸易
+  - 进出口
+  - 外资
+  - 关税
+- name: 海关总署新闻发布
+  method: html
+  category: domestic
+  url: http://www.customs.gov.cn/customs/xwfb34/index.html
+  enabled: false
+  source_weight: 10
+  source_group: customs
+  source_type: optional
+  tags:
+  - 海关
+  - 进出口
+  - 贸易
+  - 关税
+  notes: disabled_2026-06-15_check_sources_412_precondition_failed
+- name: 中国人民银行新闻
+  method: html
+  category: domestic
+  url: https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/index.html
+  source_weight: 10
+  source_group: pbc
+  source_type: optional
+  tags:
+  - 央行
+  - 人民币
+  - 外汇
+  - 银行
+  - 金融
+  - 宏观
+- name: 中国科技网
+  method: html
+  category: domestic
+  url: https://www.stdaily.com/
+  source_weight: 5
+  source_group: stdaily
+  source_type: optional
+  tags:
+  - 科技
+  - 科创
+  - AI
+  - 芯片
+  - 航天
+  - 新能源
+  - 产业
+- name: 人民网科技
+  method: html
+  category: domestic
+  url: http://scitech.people.com.cn/
+  source_weight: 5
+  source_group: people
+  source_type: optional
+  tags:
+  - 科技
+  - AI
+  - 芯片
+  - 航天
+  - 新能源
+  - 互联网
+  - 产业
+  notes: switched_to_http_2026-06-15_https_ssl_hostname_mismatch
+- name: 经济观察网 RSS
+  method: rss_index
+  category: domestic
+  url: https://www.eeo.com.cn/sypd/rss/index.html
+  source_weight: 7
+  source_group: eeo
+  source_type: optional
+  tags:
+  - 经济
+  - 金融
+  - 公司
+  - 产业
+  - 政经
+  rss_keywords:
+  - 经济
+  - 金融
+  - 公司
+  - 产业
+  - 政经
+  - 宏观
+  timeout: 6
+- name: 证券时报
+  method: html
+  category: domestic
+  url: https://www.stcn.com/
+  source_weight: 8
+  source_group: stcn
+  source_type: optional
+  tags:
+  - 证券
+  - 金融
+  - 市场
+  - 银行
+  - 资本市场
+  timeout: 6
+- name: 上海证券报
+  method: html
+  category: domestic
+  url: https://www.cnstock.com/
+  source_weight: 8
+  source_group: cnstock
+  source_type: optional
+  tags:
+  - 证券
+  - 金融
+  - 市场
+  - 宏观
+  - 公司
+  timeout: 6
+- name: 中国证券报
+  method: html
+  category: domestic
+  url: https://www.cs.com.cn/
+  source_weight: 8
+  source_group: cs
+  source_type: optional
+  tags:
+  - 证券
+  - 金融
+  - 市场
+  - 宏观
+  timeout: 6
+- name: 央视网综合
+  method: html
+  category: domestic
+  url: https://www.cctv.com/
+  source_weight: 6
+  source_group: cctv
+  source_type: optional
+  tags:
+  - 综合
+  - 主头条
+  - 国内
+  - 政策
+  - 社会
+- name: NPR News
+  method: rss
+  category: international
+  url: https://feeds.npr.org/1001/rss.xml
+  source_weight: 6
+  source_group: npr
+  source_type: core
+  tags:
+  - 美国
+  - 主流新闻
+  - 政治
+  - 社会
+  timezone: America/New_York
+- name: NPR World
+  method: rss
+  category: international
+  url: https://feeds.npr.org/1004/rss.xml
+  source_weight: 6
+  source_group: npr
+  source_type: core
+  tags:
+  - 国际
+  - 外交
+  - 地缘政治
+  timezone: America/New_York
+- name: ABC News Top Stories
+  method: rss
+  category: international
+  url: https://abcnews.go.com/abcnews/topstories
+  source_weight: 6
+  source_group: abc
+  source_type: core
+  tags:
+  - 美国
+  - 主流新闻
+  timezone: America/New_York
+- name: ABC News International
+  method: rss
+  category: international
+  url: https://abcnews.go.com/abcnews/internationalheadlines
+  source_weight: 6
+  source_group: abc
+  source_type: core
+  tags:
+  - 国际
+  - 外交
+  - 地缘政治
+  timezone: America/New_York
+- name: CBS News RSS Index
+  method: rss_index
+  category: international
+  url: https://www.cbsnews.com/rss/
+  source_weight: 6
+  source_group: cbs
+  source_type: core
+  tags:
+  - 美国
+  - 主流新闻
+  - 政治
+  - 世界
+  - MoneyWatch
+  timezone: America/New_York
+  rss_keywords:
+  - Top Stories
+  - U.S.
+  - Politics
+  - World
+  - MoneyWatch
+  fallback_urls:
+  - https://www.cbsnews.com/
+  - https://www.cbsnews.com/moneywatch/
+- name: NBC News Top Stories
+  method: rss_or_html
+  category: international
+  url: http://feeds.nbcnews.com/feeds/topstories
+  source_weight: 6
+  source_group: nbc
+  source_type: core
+  tags:
+  - 美国
+  - 主流新闻
+  timezone: America/New_York
+- name: AP News
+  method: html
+  category: international
+  url: https://apnews.com/
+  source_weight: 9
+  source_group: ap
+  source_type: optional
+  tags:
+  - 美国
+  - 主流新闻
+  - 国际
+  timezone: America/New_York
+- name: AP Business
+  method: html
+  category: international
+  url: https://apnews.com/hub/business
+  source_weight: 9
+  source_group: ap
+  source_type: optional
+  tags:
+  - 美国
+  - 商业
+  - 市场
+  - 公司
+  - 经济
+  timezone: America/New_York
+- name: CNBC Economy
+  method: rss
+  category: international
+  url: https://www.cnbc.com/id/20910258/device/rss/rss.html
+  source_weight: 9
+  source_group: cnbc
+  source_type: core
+  tags:
+  - 美国
+  - 经济
+  - 市场
+  timezone: America/New_York
+- name: CNBC Finance
+  method: rss
+  category: international
+  url: https://www.cnbc.com/id/10000664/device/rss/rss.html
+  source_weight: 9
+  source_group: cnbc
+  source_type: core
+  tags:
+  - 美国
+  - 金融
+  - 市场
+  - IPO
+  - 股票
+  - 科技公司
+  timezone: America/New_York
+- name: CNBC Technology
+  method: rss_or_html
+  category: international
+  url: https://www.cnbc.com/technology/
+  source_weight: 8
+  source_group: cnbc
+  source_type: optional
+  tags:
+  - 美国
+  - 科技
+  - AI
+  - IPO
+  - 大公司
+  - 市场
+  timezone: America/New_York
+- name: Yahoo Finance Markets
+  method: html_or_rss
+  category: international
+  url: https://finance.yahoo.com/markets/
+  source_weight: 8
+  source_group: yahoo_finance
+  source_type: core
+  tags:
+  - 美国
+  - 市场
+  - 股票
+  - IPO
+  - 公司
+  - 科技
+  timezone: America/New_York
+- name: MarketWatch
+  method: html_or_rss
+  category: international
+  url: https://www.marketwatch.com/
+  source_weight: 8
+  source_group: marketwatch
+  source_type: optional
+  tags:
+  - 美国
+  - 市场
+  - 股票
+  - IPO
+  - 科技
+  - Fed
+  timezone: America/New_York
+- name: Forbes Business
+  method: html
+  category: international
+  url: https://www.forbes.com/business/
+  source_weight: 7
+  source_group: forbes
+  source_type: optional
+  tags:
+  - 美国
+  - 商业
+  - IPO
+  - 科技
+  - 大公司
+  timezone: America/New_York
+- name: Reuters Business
+  method: html
+  category: international
+  url: https://www.reuters.com/business/
+  source_weight: 9
+  source_group: reuters
+  source_type: optional
+  tags:
+  - 全球
+  - 商业
+  - 市场
+  - IPO
+  - 科技
+  - 公司
+  timezone: UTC
+- name: Reuters World
+  method: html
+  category: international
+  url: https://www.reuters.com/world/
+  source_weight: 8
+  source_group: reuters
+  source_type: optional
+  tags:
+  - 全球
+  - 国际
+  - 地缘政治
+  - 贸易
+  - 能源
+  timezone: UTC
+- name: Reuters Technology
+  method: html
+  category: international
+  url: https://www.reuters.com/technology/
+  source_weight: 8
+  source_group: reuters
+  source_type: optional
+  tags:
+  - 全球
+  - 科技
+  - AI
+  - IPO
+  - 大公司
+  - 市场
+  timezone: UTC
+- name: Federal Reserve
+  method: rss
+  category: international
+  url: https://www.federalreserve.gov/feeds/press_all.xml
+  source_weight: 10
+  source_group: fed
+  source_type: core
+  tags:
+  - 美联储
+  - 利率
+  - 银行
+  - 金融
+  timezone: America/New_York
+- name: EIA
+  method: rss
+  category: international
+  url: http://www.eia.gov/rss/todayinenergy.xml
+  source_weight: 8
+  source_group: eia
+  source_type: core
+  tags:
+  - 能源
+  - 石油
+  - 天然气
+  - 大宗商品
+  notes: switched_to_http_2026-06-15_https_timeout_http_fallback_success
+  timezone: America/New_York
+- name: BBC World
+  method: rss
+  category: international
+  url: http://feeds.bbci.co.uk/news/world/rss.xml
+  source_weight: 5
+  source_group: bbc
+  source_type: optional
+  tags:
+  - 国际
+  - 地缘政治
+  timezone: UTC
+- name: BBC Business
+  method: rss
+  category: international
+  url: http://feeds.bbci.co.uk/news/business/rss.xml
+  source_weight: 7
+  source_group: bbc
+  source_type: optional
+  tags:
+  - 国际
+  - 商业
+  - 市场
+  - 公司
+  - 经济
+  timezone: UTC
+- name: U.S. Treasury Press Releases
+  method: html
+  category: international
+  url: https://home.treasury.gov/news/press-releases
+  source_weight: 9
+  source_group: treasury
+  source_type: core
+  tags:
+  - 美国财政部
+  - 财政
+  - 债券
+  - 制裁
+  - 金融
+  timezone: America/New_York
+- name: IMF News
+  method: html
+  category: international
+  url: https://www.imf.org/en/News
+  source_weight: 8
+  source_group: imf
+  source_type: optional
+  tags:
+  - IMF
+  - 全球经济
+  - 金融稳定
+  - 宏观
+  timezone: UTC
+- name: World Bank News
+  method: html
+  category: international
+  url: https://www.worldbank.org/en/news
+  source_weight: 8
+  source_group: world_bank
+  source_type: optional
+  tags:
+  - World Bank
+  - 全球经济
+  - 发展
+  - 贸易
+  timezone: UTC
+- name: ECB Press Releases
+  method: html
+  category: international
+  url: https://www.ecb.europa.eu/press/pr/date/html/index.en.html
+  source_weight: 8
+  source_group: ecb
+  source_type: optional
+  tags:
+  - ECB
+  - 欧元区
+  - 利率
+  - 通胀
+  - 银行
+  timezone: Europe/Berlin
+- name: CNN Top Stories
+  method: rss_or_html
+  category: international
+  url: http://rss.cnn.com/rss/cnn_topstories.rss
+  enabled: false
+  source_weight: 7
+  source_group: cnn
+  source_type: optional
+  tags:
+  - 美国
+  - 主流新闻
+  notes: disabled_2026-06-15_check_sources_stale_latest_2023-05-01
+- name: Politico
+  method: html_or_rss_index
+  category: international
+  url: https://www.politico.com/
+  enabled: false
+  source_weight: 7
+  source_group: politico
+  source_type: optional
+  tags:
+  - 美国
+  - 政策
+  - 贸易
+  - 税收
+  - 能源
+  - 农业
+  notes: disabled_2026-06-15_check_sources_403_forbidden
+- name: CNBC World
+  method: rss
+  category: international
+  url: https://www.cnbc.com/id/100727362/device/rss/rss.html
+  source_weight: 7
+  source_group: cnbc
+  source_type: optional
+  tags:
+  - 国际
+  - 市场
+  - 地缘政治
+  timezone: America/New_York
+- name: International US Economy Policy Topic
+  method: google_news_rss
+  category: international
+  query: (Fed OR Federal Reserve OR inflation OR CPI OR PPI OR rates OR rate cut OR
+    rate hike OR jobs OR payrolls OR dollar OR Treasury yields OR US economy)
+  source_weight: 8
+  source_group: google_topic_intl
+  topic_group: intl_us_economy_policy
+  source_type: core
+  tags:
+  - Fed
+  - inflation
+  - rates
+  - dollar
+  - US economy
+  timezone: America/New_York
+  max_items: 20
+- name: International Trade Sanctions Topic
+  method: google_news_rss
+  category: international
+  query: (tariff OR trade war OR USTR OR WTO OR sanctions OR export controls OR supply
+    chain OR China trade OR G7 OR G20)
+  source_weight: 8
+  source_group: google_topic_intl
+  topic_group: intl_trade_sanctions
+  source_type: core
+  tags:
+  - tariff
+  - trade
+  - sanctions
+  - export controls
+  timezone: America/New_York
+  max_items: 20
+- name: International Commodities Energy Shipping Topic
+  method: google_news_rss
+  category: international
+  query: (oil OR crude oil OR natural gas OR LNG OR commodities OR copper OR iron
+    ore OR grain OR soybean OR shipping OR tanker OR port OR Strait of Hormuz OR Red
+    Sea)
+  source_weight: 8
+  source_group: google_topic_intl
+  topic_group: intl_commodities_energy
+  source_type: core
+  tags:
+  - oil
+  - gas
+  - commodities
+  - shipping
+  - tanker
+  timezone: America/New_York
+  max_items: 20
+- name: International Business Markets Topic
+  method: google_news_rss
+  category: international
+  query: (IPO OR Nasdaq OR NYSE OR market debut OR shares OR valuation OR market cap
+    OR stock market OR S&P 500 OR bond yields OR SpaceX OR OpenAI OR Anthropic)
+  source_weight: 8
+  source_group: google_topic_intl
+  topic_group: intl_business_markets
+  source_type: core
+  tags:
+  - IPO
+  - Nasdaq
+  - NYSE
+  - stock market
+  - valuation
+  timezone: America/New_York
+  max_items: 20
+- name: International Tech Giants Topic
+  method: google_news_rss
+  category: international
+  query: (Nvidia OR Tesla OR Apple OR Microsoft OR Google OR Amazon OR Meta OR chipmaker
+    OR semiconductor OR AI company OR data center)
+  source_weight: 7
+  source_group: google_topic_intl
+  topic_group: intl_tech_giants
+  source_type: core
+  tags:
+  - Nvidia
+  - Tesla
+  - Apple
+  - Microsoft
+  - semiconductor
+  - AI
+  timezone: America/New_York
+  max_items: 20
+- name: International Geopolitics Market Impact Topic
+  method: google_news_rss
+  category: international
+  query: (Iran OR Russia Ukraine OR Strait of Hormuz OR Red Sea OR sanctions OR oil
+    tanker OR energy facility attack OR shipping disruption OR ceasefire)
+  source_weight: 7
+  source_group: google_topic_intl
+  topic_group: intl_geopolitics_market
+  source_type: core
+  tags:
+  - geopolitics
+  - oil
+  - shipping
+  - sanctions
+  timezone: America/New_York
+  max_items: 20
+- name: International Global Central Banks FX Topic
+  method: google_news_rss
+  category: international
+  query: (ECB OR "European Central Bank" OR "Bank of England" OR "Bank of Japan" OR
+    yen OR euro OR dollar index OR FX market OR currency market)
+  source_weight: 8
+  source_group: google_topic_intl
+  topic_group: intl_global_central_banks_fx
+  source_type: core
+  tags:
+  - ECB
+  - BOE
+  - BOJ
+  - FX
+  - dollar
+  timezone: America/New_York
+  max_items: 20
+- name: International Banking Credit Regulation Topic
+  method: google_news_rss
+  category: international
+  query: (banking regulation OR capital rules OR bank stress test OR credit market
+    OR treasury auction OR sovereign debt OR bond market OR financial stability)
+  source_weight: 8
+  source_group: google_topic_intl
+  topic_group: intl_banking_credit_regulation
+  source_type: core
+  tags:
+  - banking
+  - credit
+  - bond market
+  - regulation
+  timezone: America/New_York
+  max_items: 20
+- name: Bing International US Economy Policy Topic
+  method: bing_news_rss
+  category: international
+  query: (Fed OR Federal Reserve OR inflation OR CPI OR PPI OR rates OR rate cut OR
+    rate hike OR jobs OR payrolls OR dollar OR Treasury yields OR US economy)
+  source_weight: 7
+  source_group: bing_topic_intl
+  topic_group: intl_us_economy_policy
+  source_type: bing_fallback
+  tags:
+  - Fed
+  - inflation
+  - rates
+  - dollar
+  - US economy
+  timezone: America/New_York
+  max_items: 10
+- name: Bing International Trade Sanctions Topic
+  method: bing_news_rss
+  category: international
+  query: (tariff OR trade war OR USTR OR WTO OR sanctions OR export controls OR supply
+    chain OR China trade OR G7 OR G20)
+  source_weight: 7
+  source_group: bing_topic_intl
+  topic_group: intl_trade_sanctions
+  source_type: bing_fallback
+  tags:
+  - tariff
+  - trade
+  - sanctions
+  - export controls
+  timezone: America/New_York
+  max_items: 10
+- name: Bing International Commodities Energy Shipping Topic
+  method: bing_news_rss
+  category: international
+  query: (oil OR crude oil OR natural gas OR LNG OR commodities OR copper OR iron
+    ore OR grain OR soybean OR shipping OR tanker OR port OR Strait of Hormuz OR Red
+    Sea)
+  source_weight: 7
+  source_group: bing_topic_intl
+  topic_group: intl_commodities_energy
+  source_type: bing_fallback
+  tags:
+  - oil
+  - gas
+  - commodities
+  - shipping
+  - tanker
+  timezone: America/New_York
+  max_items: 10
+- name: Bing International Business Markets Topic
+  method: bing_news_rss
+  category: international
+  query: (IPO OR Nasdaq OR NYSE OR market debut OR shares OR valuation OR market cap
+    OR stock market OR S&P 500 OR bond yields OR SpaceX OR OpenAI OR Anthropic)
+  source_weight: 7
+  source_group: bing_topic_intl
+  topic_group: intl_business_markets
+  source_type: bing_fallback
+  tags:
+  - IPO
+  - Nasdaq
+  - NYSE
+  - stock market
+  - valuation
+  timezone: America/New_York
+  max_items: 10
+- name: Bing International Tech Giants Topic
+  method: bing_news_rss
+  category: international
+  query: (Nvidia OR Tesla OR Apple OR Microsoft OR Google OR Amazon OR Meta OR chipmaker
+    OR semiconductor OR AI company OR data center)
+  source_weight: 6
+  source_group: bing_topic_intl
+  topic_group: intl_tech_giants
+  source_type: bing_fallback
+  tags:
+  - Nvidia
+  - Tesla
+  - Apple
+  - Microsoft
+  - semiconductor
+  - AI
+  timezone: America/New_York
+  max_items: 10
+- name: Bing International Geopolitics Market Impact Topic
+  method: bing_news_rss
+  category: international
+  query: (Iran OR Russia Ukraine OR Strait of Hormuz OR Red Sea OR sanctions OR oil
+    tanker OR energy facility attack OR shipping disruption OR ceasefire)
+  source_weight: 6
+  source_group: bing_topic_intl
+  topic_group: intl_geopolitics_market
+  source_type: bing_fallback
+  tags:
+  - geopolitics
+  - oil
+  - shipping
+  - sanctions
+  timezone: America/New_York
+  max_items: 10
+- name: Bing International Global Central Banks FX Topic
+  method: bing_news_rss
+  category: international
+  query: (ECB OR "European Central Bank" OR "Bank of England" OR "Bank of Japan" OR
+    yen OR euro OR dollar index OR FX market OR currency market)
+  source_weight: 7
+  source_group: bing_topic_intl
+  topic_group: intl_global_central_banks_fx
+  source_type: bing_fallback
+  tags:
+  - ECB
+  - BOE
+  - BOJ
+  - FX
+  - dollar
+  timezone: America/New_York
+  max_items: 10
+- name: Bing International Banking Credit Regulation Topic
+  method: bing_news_rss
+  category: international
+  query: (banking regulation OR capital rules OR bank stress test OR credit market
+    OR treasury auction OR sovereign debt OR bond market OR financial stability)
+  source_weight: 7
+  source_group: bing_topic_intl
+  topic_group: intl_banking_credit_regulation
+  source_type: bing_fallback
+  tags:
+  - banking
+  - credit
+  - bond market
+  - regulation
+  timezone: America/New_York
+  max_items: 10

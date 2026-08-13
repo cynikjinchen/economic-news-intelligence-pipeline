@@ -1,0 +1,216 @@
+source_quality:
+  official:
+    sources:
+      - federal reserve
+      - u.s. treasury
+      - us treasury
+      - treasury department
+      - ustr
+      - eia
+      - wto
+      - imf
+      - world bank
+      - oecd
+      - ecb
+      - european central bank
+      - bank of england
+      - bank of japan
+    domains:
+      - federalreserve.gov
+      - home.treasury.gov
+      - ustr.gov
+      - eia.gov
+      - wto.org
+      - imf.org
+      - worldbank.org
+      - oecd.org
+      - ecb.europa.eu
+      - bankofengland.co.uk
+      - boj.or.jp
+  tier1_media:
+    sources:
+      - reuters
+      - ap news
+      - associated press
+      - bloomberg
+      - bbc
+      - npr
+      - nbc news
+      - abc news
+      - cbs news
+      - cnn
+      - cnbc
+      - financial times
+      - wall street journal
+      - the economist
+    domains:
+      - reuters.com
+      - apnews.com
+      - bloomberg.com
+      - bbc.com
+      - npr.org
+      - nbcnews.com
+      - abcnews.go.com
+      - cbsnews.com
+      - cnn.com
+      - cnbc.com
+      - ft.com
+      - wsj.com
+      - economist.com
+  financial_media:
+    sources:
+      - cnbc
+      - yahoo finance
+      - marketwatch
+      - barron's
+      - financial times
+      - wall street journal
+      - bloomberg
+      - reuters markets
+      - reuters business
+      - cnn business
+      - cbs moneywatch
+      - ap business
+      - fortune
+      - forbes
+      - axios
+      - politico
+    domains:
+      - finance.yahoo.com
+      - marketwatch.com
+      - barrons.com
+      - fortune.com
+      - forbes.com
+      - axios.com
+      - politico.com
+  acceptable_media:
+    sources:
+      - the guardian
+      - washington post
+      - new york times
+      - usa today
+      - the hill
+      - morningstar
+    domains:
+      - theguardian.com
+      - washingtonpost.com
+      - nytimes.com
+      - usatoday.com
+      - thehill.com
+      - morningstar.com
+  denylist:
+    sources:
+      - tmgm
+      - moomoo
+      - webull
+      - robinhood
+      - etoro
+      - plus500
+      - xm
+      - exness
+      - oanda
+      - ig
+      - fxstreet
+      - dailyfx
+      - tipranks
+      - zacks
+      - investorplace
+      - the motley fool
+      - motley fool
+      - seeking alpha
+      - benzinga
+      - finbold
+      - coinpedia
+      - stocktitan
+      - gurufocus
+      - simply wall st
+      - marketbeat
+      - investingcube
+      - tradingview
+      - forexlive
+      - investing.com
+      - investing com
+      - okx
+      - cryptorank
+      - binance
+      - bybit
+      - coinbase
+      - kraken
+      - bitget
+      - gate.io
+    domains:
+      - tmgm.com
+      - moomoo.com
+      - webull.com
+      - robinhood.com
+      - etoro.com
+      - plus500.com
+      - xm.com
+      - exness.com
+      - oanda.com
+      - ig.com
+      - fxstreet.com
+      - dailyfx.com
+      - tipranks.com
+      - zacks.com
+      - investorplace.com
+      - fool.com
+      - seekingalpha.com
+      - benzinga.com
+      - finbold.com
+      - coinpedia.org
+      - stocktitan.net
+      - gurufocus.com
+      - simplywall.st
+      - marketbeat.com
+      - investingcube.com
+      - tradingview.com
+      - forexlive.com
+      - investing.com
+      - cryptorank.io
+      - okx.com
+      - binance.com
+      - bybit.com
+      - coinbase.com
+      - kraken.com
+      - bitget.com
+      - gate.io
+  low_quality_finance_patterns:
+    - price target
+    - technical analysis
+    - buy/sell/hold
+    - forecast
+    - broker says
+    - provided by investing.com
+    - trading signal
+    - forex broker
+    - cfd
+    - price prediction
+    - analyst rating
+    - stock picks
+    - 市场分析
+    - 技术分析
+    - 差价合约
+    - 交易策略
+    - 走势
+  content_farm_patterns:
+    - everything you need to know
+    - what to know
+    - how
+    - best stocks
+    - top stocks
+    - should you buy
+    - why this stock
+  low_quality_title_patterns:
+    - eur/usd
+    - usd/jpy
+    - gbp/usd
+    - xau/usd
+    - btc/usd
+    - technical analysis
+    - price target
+    - forecast
+    - buy/sell/hold
+    - analyst rating
+    - should you buy
+    - what to know

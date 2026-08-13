@@ -1,0 +1,900 @@
+keywords:
+  quality:
+    domestic_anchor_keywords:
+      - 中国
+      - 国内
+      - 国务院
+      - 央行
+      - 人民银行
+      - 商务部
+      - 海关
+      - 海关总署
+      - 发改委
+      - 国家统计局
+      - 财政部
+      - 人民币
+      - A股
+      - 港股
+      - 证监会
+      - 中国IPO
+      - 北京
+      - 上海
+      - 深圳
+      - 香港
+      - china
+      - chinese
+      - beijing
+      - shanghai
+      - shenzhen
+      - hong kong
+      - state council
+      - pboc
+      - people's bank of china
+      - mofcom
+      - customs
+      - yuan
+      - renminbi
+    roundup_patterns:
+      - things you missed
+      - what you missed
+      - news you missed
+      - biggest news you missed
+      - weekend rundown
+      - morning briefing
+      - daily briefing
+      - evening briefing
+      - live updates
+      - live blog
+      - recap
+      - roundup
+      - newsletter
+      - photos
+      - watch live
+      - opinion
+      - analysis
+      - explainer
+      - in pictures
+      - quiz
+      - podcast
+      - here's what to know
+      - what to know
+      - here's who
+      - a history of
+      - timeline of
+      - background
+      - how .* works
+      - everything you need to know
+    chinese_roundup_patterns:
+      - 一图读懂
+      - 图解
+      - 海报
+      - 组图
+      - 直播
+      - 滚动
+      - 综述
+      - 述评
+      - 评论
+      - 快评
+      - 观察
+      - 特写
+      - 探访
+      - 走进
+      - 文化中国行
+      - 薪火相传
+      - 看见
+      - 浪漫
+      - 想象空间
+      - 带你看
+      - vlog
+      - 微视频
+    soft_news_patterns:
+      - 青少年比赛
+      - 选拔赛
+      - 大赛举行
+      - 文化活动
+      - 文旅
+      - 非遗
+      - 展览
+      - 旅游
+      - 走进
+      - 探访
+      - 故事
+      - 暖新闻
+      - 人物
+      - 生活方式
+      - 娱乐
+      - 体育花边
+      - 科普活动
+      - 校园活动
+      - 文艺演出
+      - 自然保护区
+      - 野生动物
+      - 生机勃勃
+      - 开园
+      - 以虫治虫
+      - 生态根基
+      - faith and family
+      - family
+      - comedian
+      - singer
+      - celebrity
+      - face-lift
+      - approval ratings
+      - 实时行情
+      - 走势图
+      - 财报
+      - 股票股价
+      - obesity drugs
+      - world cup
+      - soccer
+      - sports
+      - nba
+      - ufc
+    economic_quality_keywords:
+      - 央行
+      - 人民银行
+      - 社融
+      - 金融统计
+      - 人民币
+      - 外汇
+      - 银行
+      - 信贷
+      - 财政
+      - 商务部
+      - 海关
+      - 关税
+      - 贸易
+      - 进出口
+      - 出口管制
+      - 制裁
+      - 供应链
+      - 外资
+      - 期货
+      - 大宗商品
+      - 商品
+      - 农产品
+      - 粮食
+      - 玉米
+      - 大豆
+      - 棕榈油
+      - 棉花
+      - 铜
+      - 铝
+      - 锌
+      - 镍
+      - 铁矿石
+      - 钢铁
+      - 原油
+      - 天然气
+      - 能源
+      - 航运
+      - 油轮
+      - 港口
+      - cpi
+      - ppi
+      - fed
+      - federal reserve
+      - inflation
+      - rates
+      - tariff
+      - trade
+      - sanctions
+      - export controls
+      - oil
+      - natural gas
+      - shipping
+      - tanker
+      - ipo
+      - nasdaq
+      - nyse
+      - market debut
+      - shares
+      - valuation
+      - market cap
+      - openai
+      - anthropic
+      - nvidia
+      - semiconductor
+      - ai company
+      - satellite
+    general_news_keywords:
+      - 通报
+      - 会议
+      - 召开
+      - 举行
+      - 发展
+      - 建设
+      - 增长
+      - 上线
+      - 创新
+      - 首个
+      - 首次
+      - 新规
+      - 规范
+      - 治理
+      - 保护
+      - 调整
+      - 数据
+      - 报告
+      - 回应
+      - 部署
+      - 推进
+      - 启动
+      - 完成
+      - 突破
+    hard_news_keywords:
+      - 发布
+      - 出台
+      - 修订
+      - 批准
+      - 调查
+      - 制裁
+      - 禁令
+      - 清单
+      - 关税
+      - 会谈
+      - 访问
+      - 签署
+      - 声明
+      - 预警
+      - 灾害
+      - 事故
+      - 冲突
+      - 袭击
+      - 战争
+      - 停火
+      - 央行
+      - 利率
+      - 通胀
+      - 金融统计
+      - 贸易
+      - 进出口
+      - 海关
+      - 外汇
+      - 人民币
+      - 监管
+      - ai监管
+      - 芯片
+      - 半导体
+      - 产业政策
+      - 重大突破
+      - 国家级
+      - 国务院
+      - 商务部
+      - 发改委
+      - 人民银行
+      - 海关总署
+      - 网信办
+      - 工信部
+      - 财政部
+      - announces
+      - approves
+      - sanctions
+      - tariff
+      - trade
+      - ceasefire
+      - strike
+      - attack
+      - war
+      - conflict
+      - fed
+      - inflation
+      - rates
+      - economy
+      - market
+      - export controls
+      - visa
+      - immigration
+      - policy
+      - regulation
+      - investigation
+      - ban
+      - warning
+      - disaster
+      - crash
+      - summit
+      - agreement
+      - military
+      - central bank
+      - ipo
+      - initial public offering
+      - public offering
+      - listing
+      - listed
+      - market debut
+      - nasdaq debut
+      - nyse debut
+      - shares
+      - stock debut
+      - priced
+      - valuation
+      - raises
+      - record ipo
+      - largest ipo
+      - oversubscribed
+      - order book
+      - market cap
+      - trading debut
+      - surges
+      - falls in debut
+      - ticker
+      - chipmaker
+      - semiconductor
+      - ai company
+      - aerospace
+      - space company
+      - satellite
+      - 上市
+      - 挂牌
+      - 纳斯达克
+      - 纽交所
+      - 首日交易
+      - 发行价
+      - 募资
+      - 估值
+      - 市值
+      - 股票
+      - 股价
+      - 科技股
+      - 航天
+      - 卫星
+    live_page_patterns:
+      - live updates
+      - live blog
+    explainer_background_patterns:
+      - a history of
+      - what to know
+      - timeline of
+      - explainer
+      - analysis
+      - background
+      - how
+      - everything you need to know
+      - history of
+    political_sanctions_person_patterns:
+      - priest
+      - confessor
+      - religious
+      - bishop
+      - politician
+      - lawmaker
+      - official
+      - figure
+      - person
+    sanctions_economic_link_patterns:
+      - oil
+      - energy
+      - trade
+      - tariff
+      - export controls
+      - bank
+      - banking
+      - finance
+      - financial
+      - market
+      - company
+      - shipping
+      - tanker
+      - port
+      - commodity
+      - commodities
+      - dollar
+      - supply
+    reason_labels:
+      关税: trade_policy
+      贸易: trade_policy
+      进出口: trade_policy
+      海关: customs_trade
+      预警: public_safety_warning
+      灾害: public_safety_warning
+      事故: public_safety_event
+      央行: central_bank
+      人民银行: central_bank
+      金融统计: financial_data
+      美联储: fed_policy
+      fed: fed_policy
+      芯片: tech_industry
+      半导体: tech_industry
+      ai监管: ai_regulation
+      网信办: ai_regulation
+      制裁: sanctions
+      清单: sanctions
+      war: geopolitics
+      conflict: geopolitics
+      ceasefire: geopolitics
+      strike: geopolitics
+      tariff: trade_policy
+      trade: trade_policy
+      visa: policy
+      policy: policy
+      ipo: business_market_hard_news
+      initial public offering: business_market_hard_news
+      market debut: business_market_hard_news
+      nasdaq debut: business_market_hard_news
+      nyse debut: business_market_hard_news
+      trading debut: business_market_hard_news
+      openai: tech_industry_hard_news
+      anthropic: tech_industry_hard_news
+      nvidia: tech_industry_hard_news
+
+  rank:
+    headline_keywords:
+      - 习近平
+      - 国务院
+      - 中央
+      - 外交
+      - 会谈
+      - 峰会
+      - 战争
+      - 冲突
+      - 袭击
+      - 制裁
+      - 重大
+      - 政策
+      - 央行
+      - 利率
+      - 通胀
+      - g7
+      - g20
+      - wto
+      - imf
+      - fed
+      - federal reserve
+      - 美国
+      - 中国
+      - 欧盟
+      - 市场
+      - 暴跌
+      - 暴涨
+      - 灾害
+      - 事故
+      - ai
+      - 人工智能
+      - 芯片
+      - 半导体
+      - 新能源
+      - 监管
+    finance_keywords:
+      - 财经
+      - 宏观
+      - 贸易
+      - 进出口
+      - 央行
+      - 银行
+      - 人民币
+      - 外汇
+      - 金融
+      - 市场
+      - 关税
+      - 商务部
+      - 发改委
+      - 财政
+      - 利率
+    industry_keywords:
+      - 关税
+      - 贸易
+      - 进出口
+      - 海关
+      - 期货
+      - 商品
+      - 大宗商品
+      - 农产品
+      - 粮食
+      - 玉米
+      - 大豆
+      - 棕榈油
+      - 糖
+      - 棉花
+      - 有色金属
+      - 铜
+      - 铝
+      - 锌
+      - 镍
+      - 铁矿石
+      - 钢铁
+      - 银行
+      - 信用证
+      - 贸易融资
+      - 外汇
+      - 人民币
+      - 央行
+      - 发改委
+      - 商务部
+      - 美联储
+      - 美元
+      - 航运
+      - 能源
+      - 石油
+      - 天然气
+      - 地缘政治
+    tech_keywords:
+      - 科技
+      - ai
+      - 人工智能
+      - 大模型
+      - 芯片
+      - 半导体
+      - 算力
+      - 数据中心
+      - 云计算
+      - 机器人
+      - 低空经济
+      - 新能源
+      - 智能汽车
+      - 电动车
+      - 自动驾驶
+      - 航天
+      - 卫星
+      - 量子
+      - 互联网
+      - 平台经济
+      - 数字经济
+      - openai
+      - anthropic
+      - nvidia
+      - semiconductor
+      - ai company
+      - satellite
+    business_keywords:
+      - business
+      - company
+      - stock
+      - shares
+      - earnings
+      - market
+      - finance
+    business_market_hard_news_keywords:
+      - ipo
+      - initial public offering
+      - public offering
+      - listing
+      - listed
+      - market debut
+      - nasdaq debut
+      - nyse debut
+      - shares
+      - stock debut
+      - priced
+      - valuation
+      - raises
+      - record ipo
+      - largest ipo
+      - oversubscribed
+      - order book
+      - market cap
+      - trading debut
+      - surges
+      - falls in debut
+      - ticker
+      - chipmaker
+      - semiconductor
+      - ai company
+      - aerospace
+      - space company
+      - satellite
+      - 上市
+      - 挂牌
+      - 纳斯达克
+      - 纽交所
+      - 首日交易
+      - 发行价
+      - 募资
+      - 估值
+      - 市值
+      - 股票
+      - 股价
+      - 科技股
+      - 航天
+      - 卫星
+      - 半导体
+      - 芯片
+    economic_priority_keywords:
+      - 央行
+      - 人民银行
+      - fed
+      - federal reserve
+      - 利率
+      - 降息
+      - 加息
+      - 通胀
+      - cpi
+      - ppi
+      - 就业
+      - 社融
+      - 金融统计
+      - 汇率
+      - 人民币
+      - 美元
+      - 外汇
+      - 银行
+      - 信贷
+      - trade
+      - tariff
+      - 关税
+      - 贸易
+      - 进出口
+      - 海关
+      - 出口管制
+      - export controls
+      - 供应链
+      - 外资
+      - 商务部
+      - ustr
+      - wto
+      - 贸易谈判
+    trade_commodity_priority_keywords:
+      - 期货
+      - 大宗商品
+      - 商品
+      - 农产品
+      - 粮食
+      - 玉米
+      - 大豆
+      - 棕榈油
+      - 糖
+      - 棉花
+      - 有色金属
+      - 铜
+      - 铝
+      - 锌
+      - 镍
+      - 铁矿石
+      - 钢铁
+      - 原油
+      - 天然气
+      - 能源
+      - 航运
+      - 油轮
+      - 港口
+      - 霍尔木兹海峡
+      - 红海
+      - futures
+      - commodity
+      - commodities
+      - grain
+      - corn
+      - soybean
+      - copper
+      - aluminum
+      - zinc
+      - nickel
+      - iron ore
+      - steel
+      - oil
+      - crude
+      - natural gas
+      - energy
+      - shipping
+      - tanker
+      - port
+      - strait of hormuz
+      - red sea
+    market_impact_keywords:
+      - 股市
+      - 债券
+      - ipo
+      - 上市
+      - 挂牌
+      - nasdaq
+      - nyse
+      - 市值
+      - 估值
+      - 募资
+      - 首日交易
+      - 股票
+      - market debut
+      - listing
+      - shares
+      - valuation
+      - market cap
+      - stock
+      - bond
+      - yield
+      - s&p 500
+      - dow
+      - index
+      - ticker
+    economic_tech_keywords:
+      - ai
+      - 人工智能
+      - 大模型
+      - 芯片
+      - 半导体
+      - 算力
+      - 数据中心
+      - 新能源
+      - 机器人
+      - 智能汽车
+      - 自动驾驶
+      - 航天
+      - 卫星
+    public_safety_keywords:
+      - 预警
+      - 灾害
+      - 事故
+      - 袭击
+      - 坠机
+      - 地震
+      - 洪水
+      - storm
+      - disaster
+      - crash
+      - attack
+    global_macro_finance_keywords:
+      - ecb
+      - european central bank
+      - bank of england
+      - bank of japan
+      - imf
+      - world bank
+      - treasury
+      - treasury yields
+      - bond yields
+      - dollar
+      - euro
+      - yen
+      - currency
+      - central bank
+      - sovereign debt
+      - fiscal
+    us_economy_keywords:
+      - fed
+      - federal reserve
+      - inflation
+      - cpi
+      - ppi
+      - rates
+      - rate cut
+      - rate hike
+      - unemployment
+      - jobs
+      - payrolls
+      - dollar
+      - treasury yields
+      - gdp
+      - fiscal
+      - deficit
+      - tax
+      - budget
+      - consumer spending
+      - retail sales
+      - economy
+      - trade policy
+      - tariff
+    non_economic_soft_keywords:
+      - 文化
+      - 文旅
+      - 非遗
+      - 体育
+      - 娱乐
+      - 人物
+      - 访谈
+      - 生活方式
+      - 健康科普
+      - 青少年比赛
+      - 活动举行
+      - 展览
+      - 故事
+      - 暖新闻
+      - soft
+      - newsletter
+      - roundup
+      - opinion
+      - analysis
+      - explainer
+      - sports
+      - entertainment
+      - lifestyle
+      - health
+    international_political_only_keywords:
+      - priest
+      - confessor
+      - religious
+      - bishop
+      - church
+      - historian
+      - crime
+      - criminal
+      - 人物
+      - 牧师
+      - 宗教
+      - 人物背景
+    sanctions_person_only_keywords:
+      - priest
+      - confessor
+      - religious
+      - bishop
+      - church
+      - politician
+      - lawmaker
+      - official
+      - figure
+      - person
+      - 牧师
+      - 宗教
+      - 人物
+
+  collect:
+    domestic_economic_keywords:
+      - 央行
+      - 人民银行
+      - 社融
+      - 金融统计
+      - 人民币
+      - 外汇
+      - 银行
+      - 信贷
+      - 财政
+      - 商务部
+      - 海关
+      - 关税
+      - 贸易
+      - 进出口
+      - 出口管制
+      - 供应链
+      - 外资
+      - 期货
+      - 大宗商品
+      - 商品
+      - 农产品
+      - 粮食
+      - 玉米
+      - 大豆
+      - 棕榈油
+      - 棉花
+      - 铜
+      - 铝
+      - 锌
+      - 镍
+      - 铁矿石
+      - 钢铁
+      - 原油
+      - 天然气
+      - 能源
+      - 航运
+      - 港口
+      - cpi
+      - ppi
+      - ipo
+      - 市场
+      - 科技
+      - 芯片
+      - 半导体
+      - 人工智能
+    international_economic_keywords:
+      - fed
+      - federal reserve
+      - ecb
+      - bank of england
+      - bank of japan
+      - inflation
+      - cpi
+      - ppi
+      - rates
+      - unemployment
+      - gdp
+      - tariff
+      - trade
+      - export controls
+      - sanctions
+      - supply chain
+      - oil
+      - crude
+      - natural gas
+      - energy
+      - shipping
+      - tanker
+      - commodity
+      - commodities
+      - copper
+      - soybean
+      - corn
+      - ipo
+      - listing
+      - market debut
+      - shares
+      - valuation
+      - market cap
+      - ai
+      - semiconductor
+      - satellite
